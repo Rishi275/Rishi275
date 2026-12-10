@@ -20,7 +20,7 @@
 | [Tencent-Reimagine](https://tencent-reimagine.vercel.app/) | Tencent redesign concept | React |
 | [Job Portal](https://freshers.vercel.app/) | Job search platform for freshers | React JS |
 | [Divyam](https://divyam.com) | Business website | Next.js 16/PWA |
-| [MetaGlobal](https://metaglobal.in) | Build Website From Zero Code |  Next.js 16/PWA |
+| [MetaGlobal](https://metaglobal.in) | StartUp - MetaGlobal Pvt. Ltd. |
 
 ## 📱 Connect with me
 
@@ -34,7 +34,7 @@
   <a href="https://www.youtube.com/channel/UC2QyEs_S-nuUKzJgh0alx7Q">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Badge"/>
   </a>
-  <a href="https://www.instagram.com/t_a_r_rishi/">
+  <a href="https://www.instagram.com/rishi_decodes/">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Badge"/>
   </a>
 </div>
